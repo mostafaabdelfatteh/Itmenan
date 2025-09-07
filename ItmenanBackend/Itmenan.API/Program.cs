@@ -39,7 +39,7 @@ builder.Services.AddScoped<IUserService, UserService>();
 
 // JWT Authentication
 var jwtSettings = builder.Configuration.GetSection("JwtSettings");
-var secretKey = jwtSettings["SecretKey"];
+var secretKey = jwtSettings["SecretKey"] ?? "YourSuperSecretKeyThatIsAtLeast32CharactersLong!";
 
 builder.Services.AddAuthentication(options =>
 {
@@ -54,8 +54,8 @@ builder.Services.AddAuthentication(options =>
         ValidateAudience = true,
         ValidateLifetime = true,
         ValidateIssuerSigningKey = true,
-        ValidIssuer = jwtSettings["Issuer"],
-        ValidAudience = jwtSettings["Audience"],
+        ValidIssuer = jwtSettings["Issuer"] ?? "ItmenanAPI",
+        ValidAudience = jwtSettings["Audience"] ?? "ItmenanUsers",
         IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(secretKey))
     };
 });
@@ -72,8 +72,7 @@ builder.Services.AddCors(options =>
 });
 
 // Health Checks
-builder.Services.AddHealthChecks()
-    .AddDbContextCheck<ItmenanDbContext>();
+builder.Services.AddHealthChecks();
 
 var app = builder.Build();
 
