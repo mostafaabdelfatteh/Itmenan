@@ -1,97 +1,154 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# 🏥 تطبيق "اطمئنان" - إدارة التحاليل الطبية
 
-# Getting Started
+## 📱 نظرة عامة
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+تطبيق "اطمئنان" هو تطبيق طبي متكامل لإدارة ومقارنة نتائج التحاليل الطبية مع دعم كامل للذكاء الاصطناعي. يوفر التطبيق واجهة عربية شاملة مع 90+ نوع تحليل طبي و50+ هرمون مختلف.
 
-## Step 1: Start Metro
+## 🎯 المميزات الرئيسية
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+### ✅ **إدارة التحاليل الطبية**
+- **90+ نوع تحليل** طبي شامل
+- **50+ هرمون** مختلف
+- **رفع صور التحاليل** من الكاميرا أو المعرض
+- **مقارنة النتائج** بين التحاليل المختلفة
+- **تتبع الاتجاهات** الصحية
 
-To start the Metro dev server, run the following command from the root of your React Native project:
+### 🤖 **الذكاء الاصطناعي (4 مميزات)**
+1. **🧠 التحليل الذكي** - تحليل شامل مع توصيات
+2. **🤖 المساعد الذكي** - دردشة تفاعلية عن الصحة
+3. **📸 تحليل الصور** - استخراج البيانات من صور التحاليل
+4. **🔮 توقع المخاطر** - تحليل المخاطر الصحية المستقبلية
 
-```sh
-# Using npm
-npm start
+### 🎨 **التصميم والواجهة**
+- **واجهة عربية كاملة** مع دعم RTL
+- **تصميم أخضر صحي** مريح للعين
+- **لوجو معبر** - قلب أخضر مع علامة صح ❤️✅
+- **تجربة مستخدم سلسة** ومتجاوبة
 
-# OR using Yarn
-yarn start
+## 🚀 التشغيل السريع
+
+### **🤖 Android (متاح الآن)**
+```bash
+npm install
+npm run android
 ```
 
-## Step 2: Build and run your app
+### **🍎 iOS (يحتاج macOS)**
+```bash
+npm install
+npm run pod:install
+npm run ios
+```
 
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
+## 📋 بيانات الدخول الافتراضية
 
-### Android
+```
+البريد الإلكتروني: test@example.com
+كلمة المرور: password123
+الاسم: مستخدم تجريبي
+رقم الموبيل: +201234567890
+```
 
-```sh
-# Using npm
+## 📚 الوثائق الشاملة
+
+### **📊 وثائق البيانات**
+- **[وثائق نماذج البيانات](DATA_MODELS_DOCUMENTATION.md)** - شرح مفصل لجميع النماذج
+- **[مخططات هيكل البيانات](DATA_STRUCTURE_DIAGRAMS.md)** - مخططات بصرية للهيكل
+- **[أمثلة البيانات](DATA_EXAMPLES.json)** - أمثلة عملية للبيانات
+
+### **🚀 أدلة التشغيل**
+- **[دليل Cross Platform](CROSS_PLATFORM_GUIDE.md)** - تشغيل على Android و iOS
+- **[دليل المميزات](README_CROSS_PLATFORM.md)** - ملخص جميع المميزات
+
+### **📚 مراجع المطور**
+- **[دليل المطور](DOCUMENTATION_README.md)** - دليل شامل للمطورين
+- **[فهرس الوثائق](DOCUMENTATION_INDEX.md)** - فهرس سريع للوثائق
+
+## 🎯 فئات التحاليل المتاحة
+
+### **🧬 الهرمونات (50+ هرمون)**
+- الهرمونات الجنسية (تستوستيرون، إستروجين، بروجسترون)
+- هرمونات الغدة النخامية (هرمون النمو، برولاكتين)
+- هرمونات الغدة الكظرية (كورتيزول، ألدوستيرون)
+- هرمونات البنكرياس (أنسولين، الببتيد C)
+
+### **🩸 تحاليل الدم الأساسية**
+- صورة دم كاملة (CBC)
+- الهيموجلوبين والهيماتوكريت
+- عدد كريات الدم البيضاء والحمراء
+- عدد الصفائح الدموية
+
+### **🧪 الكيمياء الحيوية**
+- السكر في الدم والسكر التراكمي
+- الكوليسترول (الكلي، الجيد، الضار)
+- الدهون الثلاثية
+
+### **🫀 وظائف الأعضاء**
+- وظائف الكبد (ALT, AST, البيليروبين)
+- وظائف الكلى (الكرياتينين، اليوريا)
+- الغدة الدرقية (TSH, T3, T4)
+- الفيتامينات (د، ب12، حمض الفوليك)
+
+## 🔧 الأوامر المفيدة
+
+```bash
+# تثبيت التبعيات
+npm install
+
+# تشغيل على Android
 npm run android
 
-# OR using Yarn
-yarn android
-```
-
-### iOS
-
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
-
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
-
-```sh
-bundle install
-```
-
-Then, and every time you update your native dependencies, run:
-
-```sh
-bundle exec pod install
-```
-
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
-
-```sh
-# Using npm
+# تشغيل على iOS
 npm run ios
 
-# OR using Yarn
-yarn ios
+# تثبيت CocoaPods (iOS)
+npm run pod:install
+
+# تنظيف المشروع
+npm run clean
+
+# تنظيف Android فقط
+npm run clean:android
+
+# تنظيف iOS فقط
+npm run clean:ios
 ```
 
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
+## 📊 إحصائيات المشروع
 
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
+- **📱 الأنظمة:** Android ✅ | iOS 🔶
+- **🧬 أنواع التحاليل:** 90+ نوع
+- **🔬 الهرمونات:** 50+ هرمون
+- **🤖 مميزات AI:** 4 مميزات
+- **📄 نماذج البيانات:** 10 نماذج
+- **🌍 اللغة:** عربي كامل
+- **🎨 التصميم:** أخضر صحي
 
-## Step 3: Modify your app
+## 🔐 الأمان والخصوصية
 
-Now that you have successfully run the app, let's make changes!
+- **تشفير البيانات** الحساسة
+- **نظام مصادقة** Firebase
+- **بيانات محلية** للتطوير
+- **عدم مشاركة** البيانات مع أطراف ثالثة
 
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
+## 📞 الدعم والمساعدة
 
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
+- **الموقع:** www.itmanan.com
+- **البريد الإلكتروني:** support@itmanan.com
+- **التطبيق:** اطمئنان
 
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
+## 🎉 الخلاصة
 
-## Congratulations! :tada:
+تطبيق "اطمئنان" يوفر:
 
-You've successfully run and modified your React Native App. :partying_face:
+- **🏥 إدارة شاملة** للتحاليل الطبية
+- **🤖 ذكاء اصطناعي** متقدم
+- **📱 دعم كامل** لـ Android و iOS
+- **🌍 واجهة عربية** كاملة
+- **🔒 أمان عالي** للبيانات
 
-### Now what?
+**التطبيق جاهز للاستخدام ويعمل على Android، وجاهز للتشغيل على iOS!** 🎉💚
 
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
+---
 
-# Troubleshooting
-
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
-
-# Learn More
-
-To learn more about React Native, take a look at the following resources:
-
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+**تم تطوير التطبيق بواسطة فريق اطمئنان** 💚🏥# Itmenan

@@ -1,0 +1,400 @@
+{
+  "user_examples": {
+    "sample_user": {
+      "id": "user_123456789",
+      "email": "ahmed.mohamed@example.com",
+      "name": "أحمد محمد علي",
+      "phone": "+201234567890",
+      "dateOfBirth": "1990-05-15",
+      "gender": "male",
+      "createdAt": "2024-01-15T10:30:00Z"
+    },
+    "sample_user_female": {
+      "id": "user_987654321",
+      "email": "fatima.hassan@example.com",
+      "name": "فاطمة حسن محمود",
+      "phone": "+201987654321",
+      "dateOfBirth": "1985-12-03",
+      "gender": "female",
+      "createdAt": "2024-02-20T14:45:00Z"
+    }
+  },
+  
+  "lab_test_examples": {
+    "complete_blood_count": {
+      "id": "test_cbc_001",
+      "userId": "user_123456789",
+      "testName": "صورة دم كاملة",
+      "testDate": "2024-03-15T09:00:00Z",
+      "results": [
+        {
+          "parameter": "الهيموجلوبين",
+          "value": 14.5,
+          "unit": "g/dL",
+          "normalRange": "12-16",
+          "status": "normal"
+        },
+        {
+          "parameter": "الهيماتوكريت",
+          "value": 42.3,
+          "unit": "%",
+          "normalRange": "36-46",
+          "status": "normal"
+        },
+        {
+          "parameter": "عدد كريات الدم البيضاء",
+          "value": 7500,
+          "unit": "/μL",
+          "normalRange": "4000-11000",
+          "status": "normal"
+        },
+        {
+          "parameter": "عدد كريات الدم الحمراء",
+          "value": 4.8,
+          "unit": "million/μL",
+          "normalRange": "4.5-5.5",
+          "status": "normal"
+        },
+        {
+          "parameter": "عدد الصفائح الدموية",
+          "value": 285000,
+          "unit": "/μL",
+          "normalRange": "150000-450000",
+          "status": "normal"
+        }
+      ],
+      "notes": "تحليل روتيني - النتائج طبيعية",
+      "labName": "مختبر الصحة المتقدم",
+      "doctorName": "د. أحمد علي",
+      "imageUri": "https://example.com/lab-images/cbc_001.jpg"
+    },
+    
+    "diabetes_panel": {
+      "id": "test_diabetes_002",
+      "userId": "user_123456789",
+      "testName": "تحليل السكري",
+      "testDate": "2024-03-20T08:30:00Z",
+      "results": [
+        {
+          "parameter": "السكر في الدم",
+          "value": 95,
+          "unit": "mg/dL",
+          "normalRange": "70-100",
+          "status": "normal"
+        },
+        {
+          "parameter": "السكر التراكمي",
+          "value": 5.8,
+          "unit": "%",
+          "normalRange": "<5.7",
+          "status": "high"
+        },
+        {
+          "parameter": "الأنسولين",
+          "value": 15.2,
+          "unit": "μU/mL",
+          "normalRange": "2-25",
+          "status": "normal"
+        }
+      ],
+      "notes": "السكر التراكمي مرتفع قليلاً - يحتاج متابعة",
+      "labName": "مختبر التشخيص الطبي",
+      "doctorName": "د. سارة أحمد",
+      "imageUri": "https://example.com/lab-images/diabetes_002.jpg"
+    },
+    
+    "hormone_panel": {
+      "id": "test_hormones_003",
+      "userId": "user_987654321",
+      "testName": "تحليل الهرمونات",
+      "testDate": "2024-03-25T07:00:00Z",
+      "results": [
+        {
+          "parameter": "هرمون التستوستيرون",
+          "value": 0.8,
+          "unit": "ng/mL",
+          "normalRange": "0.1-0.8",
+          "status": "normal"
+        },
+        {
+          "parameter": "هرمون الإستروجين",
+          "value": 45.2,
+          "unit": "pg/mL",
+          "normalRange": "15-350",
+          "status": "normal"
+        },
+        {
+          "parameter": "هرمون البروجسترون",
+          "value": 2.1,
+          "unit": "ng/mL",
+          "normalRange": "0.1-25",
+          "status": "normal"
+        },
+        {
+          "parameter": "هرمون البرولاكتين",
+          "value": 18.5,
+          "unit": "ng/mL",
+          "normalRange": "2-25",
+          "status": "normal"
+        },
+        {
+          "parameter": "هرمون الكورتيزول",
+          "value": 12.8,
+          "unit": "μg/dL",
+          "normalRange": "6-23",
+          "status": "normal"
+        }
+      ],
+      "notes": "جميع الهرمونات في المعدل الطبيعي",
+      "labName": "مختبر الهرمونات المتخصص",
+      "doctorName": "د. محمد حسن",
+      "imageUri": "https://example.com/lab-images/hormones_003.jpg"
+    }
+  },
+  
+  "comparison_examples": {
+    "blood_sugar_comparison": {
+      "test1": {
+        "id": "test_glucose_old",
+        "userId": "user_123456789",
+        "testName": "السكر في الدم",
+        "testDate": "2024-01-15T09:00:00Z",
+        "results": [
+          {
+            "parameter": "السكر في الدم",
+            "value": 110,
+            "unit": "mg/dL",
+            "normalRange": "70-100",
+            "status": "high"
+          }
+        ]
+      },
+      "test2": {
+        "id": "test_glucose_new",
+        "userId": "user_123456789",
+        "testName": "السكر في الدم",
+        "testDate": "2024-03-20T08:30:00Z",
+        "results": [
+          {
+            "parameter": "السكر في الدم",
+            "value": 95,
+            "unit": "mg/dL",
+            "normalRange": "70-100",
+            "status": "normal"
+          }
+        ]
+      },
+      "differences": [
+        {
+          "parameter": "السكر في الدم",
+          "value1": 110,
+          "value2": 95,
+          "change": "decreased",
+          "percentageChange": -13.6
+        }
+      ]
+    }
+  },
+  
+  "ai_analysis_examples": {
+    "normal_analysis": {
+      "overallHealth": "good",
+      "riskFactors": [
+        "السكر التراكمي مرتفع قليلاً"
+      ],
+      "recommendations": [
+        "تقليل تناول السكريات والكربوهيدرات البسيطة",
+        "ممارسة الرياضة بانتظام",
+        "مراقبة مستوى السكر شهرياً",
+        "استشارة طبيب الغدد الصماء"
+      ],
+      "urgentAlerts": [],
+      "trendAnalysis": "تحسن في مستوى السكر في الدم مقارنة بالتحليل السابق",
+      "confidence": 0.85
+    },
+    
+    "critical_analysis": {
+      "overallHealth": "poor",
+      "riskFactors": [
+        "مستوى السكر مرتفع جداً",
+        "الكوليسترول مرتفع",
+        "ضغط الدم مرتفع"
+      ],
+      "recommendations": [
+        "مراجعة طبية فورية",
+        "تغيير نمط الحياة فوراً",
+        "تناول الأدوية الموصوفة",
+        "مراقبة يومية للمؤشرات الحيوية"
+      ],
+      "urgentAlerts": [
+        "يوجد نتائج حرجة تحتاج مراجعة طبية فورية",
+        "خطر الإصابة بمرض السكري من النوع الثاني",
+        "خطر الإصابة بأمراض القلب والأوعية الدموية"
+      ],
+      "trendAnalysis": "تدهور في الحالة الصحية مقارنة بالتحاليل السابقة",
+      "confidence": 0.92
+    }
+  },
+  
+  "health_prediction_examples": {
+    "low_risk": {
+      "diabetesRisk": 15,
+      "heartDiseaseRisk": 8,
+      "kidneyDiseaseRisk": 5,
+      "liverDiseaseRisk": 3,
+      "recommendations": [
+        "الحفاظ على نمط حياة صحي",
+        "ممارسة الرياضة بانتظام",
+        "تناول طعام متوازن",
+        "إجراء فحوصات دورية"
+      ],
+      "riskLevel": "low"
+    },
+    
+    "high_risk": {
+      "diabetesRisk": 75,
+      "heartDiseaseRisk": 60,
+      "kidneyDiseaseRisk": 45,
+      "liverDiseaseRisk": 30,
+      "recommendations": [
+        "مراجعة طبية فورية",
+        "تغيير نمط الحياة جذرياً",
+        "تناول الأدوية الوقائية",
+        "مراقبة مستمرة للمؤشرات الحيوية"
+      ],
+      "riskLevel": "high"
+    }
+  },
+  
+  "image_analysis_examples": {
+    "lab_report_ocr": {
+      "detectedText": "Complete Blood Count\nHemoglobin: 14.5 g/dL\nHematocrit: 42.3%\nWBC: 7500 /μL\nRBC: 4.8 million/μL\nPlatelets: 285000 /μL",
+      "extractedValues": [
+        {
+          "parameter": "الهيموجلوبين",
+          "value": 14.5,
+          "unit": "g/dL",
+          "normalRange": "12-16",
+          "status": "normal"
+        },
+        {
+          "parameter": "الهيماتوكريت",
+          "value": 42.3,
+          "unit": "%",
+          "normalRange": "36-46",
+          "status": "normal"
+        }
+      ],
+      "confidence": 0.88,
+      "suggestions": [
+        "تم استخراج النتائج بنجاح",
+        "جميع القيم في المعدل الطبيعي",
+        "لا توجد نتائج تحتاج انتباه خاص"
+      ]
+    }
+  },
+  
+  "chat_examples": {
+    "conversation": [
+      {
+        "id": "msg_001",
+        "text": "ما معنى ارتفاع السكر التراكمي؟",
+        "isUser": true,
+        "timestamp": "2024-03-20T10:30:00Z"
+      },
+      {
+        "id": "msg_002",
+        "text": "السكر التراكمي (HbA1c) يقيس متوسط مستوى السكر في الدم خلال آخر 2-3 أشهر. القيمة الطبيعية أقل من 5.7%. إذا كانت أعلى من ذلك، فقد يشير إلى: 1) مرحلة ما قبل السكري (5.7-6.4%) 2) مرض السكري (أعلى من 6.5%). يُنصح بمراجعة طبيب الغدد الصماء وإجراء تغييرات في نمط الحياة.",
+        "isUser": false,
+        "timestamp": "2024-03-20T10:30:15Z"
+      },
+      {
+        "id": "msg_003",
+        "text": "ما هي الأطعمة التي يجب تجنبها؟",
+        "isUser": true,
+        "timestamp": "2024-03-20T10:31:00Z"
+      },
+      {
+        "id": "msg_004",
+        "text": "للحفاظ على مستوى السكر الطبيعي، تجنب: 1) السكريات المضافة والحلويات 2) المشروبات الغازية والعصائر المحلاة 3) الكربوهيدرات المكررة (الأرز الأبيض، الخبز الأبيض) 4) الأطعمة المقلية 5) الدهون المشبعة. بدلاً من ذلك، تناول: الخضروات، الفواكه، الحبوب الكاملة، البروتينات الخالية من الدهون.",
+        "isUser": false,
+        "timestamp": "2024-03-20T10:31:20Z"
+      }
+    ]
+  },
+  
+  "lab_test_types_examples": {
+    "blood_tests": [
+      {
+        "id": "cbc",
+        "arabicName": "صورة دم كاملة",
+        "englishName": "Complete Blood Count",
+        "abbreviation": "CBC",
+        "category": "تحاليل الدم"
+      },
+      {
+        "id": "hemoglobin",
+        "arabicName": "الهيموجلوبين",
+        "englishName": "Hemoglobin",
+        "abbreviation": "Hb",
+        "category": "تحاليل الدم"
+      }
+    ],
+    
+    "hormone_tests": [
+      {
+        "id": "testosterone",
+        "arabicName": "هرمون التستوستيرون",
+        "englishName": "Testosterone",
+        "abbreviation": "TESTO",
+        "category": "الهرمونات"
+      },
+      {
+        "id": "estradiol",
+        "arabicName": "هرمون الإستروجين",
+        "englishName": "Estradiol",
+        "abbreviation": "E2",
+        "category": "الهرمونات"
+      },
+      {
+        "id": "progesterone",
+        "arabicName": "هرمون البروجسترون",
+        "englishName": "Progesterone",
+        "abbreviation": "PROG",
+        "category": "الهرمونات"
+      }
+    ],
+    
+    "biochemistry_tests": [
+      {
+        "id": "glucose",
+        "arabicName": "السكر في الدم",
+        "englishName": "Blood Glucose",
+        "abbreviation": "GLU",
+        "category": "الكيمياء الحيوية"
+      },
+      {
+        "id": "cholesterol",
+        "arabicName": "الكوليسترول الكلي",
+        "englishName": "Total Cholesterol",
+        "abbreviation": "TC",
+        "category": "الكيمياء الحيوية"
+      }
+    ]
+  },
+  
+  "statistics": {
+    "total_tests": 90,
+    "hormone_tests": 50,
+    "blood_tests": 6,
+    "biochemistry_tests": 6,
+    "liver_function_tests": 4,
+    "kidney_function_tests": 3,
+    "thyroid_tests": 3,
+    "vitamin_tests": 3,
+    "other_tests": 8,
+    "categories": 8,
+    "data_models": 10,
+    "ai_features": 4
+  }
+}
