@@ -1,0 +1,62 @@
+version: '3.8'
+
+services:
+  # Itmenan API Service
+  itmenan-api:
+    build: .
+    container_name: itmenan-api
+    ports:
+      - "5000:80"
+      - "5001:443"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ConnectionStrings__DefaultConnection=Server=itmenan-db;Database=ItmenanDB;User Id=sa;Password=ItmenanPassword123!;TrustServerCertificate=true;MultipleActiveResultSets=true
+      - JwtSettings__SecretKey=YourSuperSecretKeyThatIsAtLeast32CharactersLong!
+      - JwtSettings__Issuer=ItmenanAPI
+      - JwtSettings__Audience=ItmenanUsers
+    depends_on:
+      - itmenan-db
+    networks:
+      - itmenan-network
+    restart: unless-stopped
+
+  # SQL Server Database
+  itmenan-db:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: itmenan-db
+    environment:
+      - ACCEPT_EULA=Y
+      - SA_PASSWORD=ItmenanPassword123!
+      - MSSQL_PID=Express
+    ports:
+      - "1433:1433"
+    volumes:
+      - itmenan-db-data:/var/opt/mssql
+      - ./init-db.sql:/docker-entrypoint-initdb.d/init-db.sql
+    networks:
+      - itmenan-network
+    restart: unless-stopped
+
+  # Redis Cache (Optional)
+  itmenan-redis:
+    image: redis:7-alpine
+    container_name: itmenan-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - itmenan-redis-data:/data
+    networks:
+      - itmenan-network
+    restart: unless-stopped
+    command: redis-server --appendonly yes
+
+volumes:
+  itmenan-db-data:
+    driver: local
+  itmenan-redis-data:
+    driver: local
+
+networks:
+  itmenan-network:
+    driver: bridge
+
